@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+<rect width="640" height="240" rx="24" fill="#f4f8f6"/>
+<g fill="#17695a"><ellipse cx="120" cy="148" rx="46" ry="38"/><ellipse cx="62" cy="106" rx="17" ry="22"/><ellipse cx="99" cy="70" rx="18" ry="24"/><ellipse cx="143" cy="70" rx="18" ry="24"/><ellipse cx="180" cy="106" rx="17" ry="22"/></g>
+<path d="M101 148l14 14 27-29" fill="none" stroke="#f4f8f6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="220" y="130" font-family="DejaVu Sans, Arial" font-size="52" font-weight="bold" fill="#17695a">Huella<tspan fill="#e07a2f">PQRS</tspan></text>
+<text x="223" y="166" font-family="DejaVu Sans, Arial" font-size="19" fill="#44524e">Atención para perros y gatos</text>
+</svg>
